@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PhysioCore — Move Better, Live Better</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;0,9..144,700;1,9..144,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<!-- NAV -->
+<nav id="navbar">
+  <a href="#" class="nav-logo">Physio<span>Core</span></a>
+  <ul class="nav-links">
+    <li><a href="#services">Services</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#team">Team</a></li>
+    <li><a href="#testimonials">Reviews</a></li>
+    <li><button class="nav-cta" data-open-booking>Book Now</button></li>
+  </ul>
+  <div class="nav-hamburger" id="hamburger" onclick="toggleMenu()">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#services" onclick="toggleMenu()">Services</a>
+  <a href="#about" onclick="toggleMenu()">About</a>
+  <a href="#team" onclick="toggleMenu()">Team</a>
+  <a href="#testimonials" onclick="toggleMenu()">Reviews</a>
+  <button onclick="openBookingModal(); toggleMenu();" style="color:var(--sage); background:none; border:none; font-size:1.5rem; font-family:var(--ff-display); cursor:pointer;">Book Now</button>
+</div>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-left">
+    <div class="hero-eyebrow">Trusted Since 2008</div>
+    <h1>Restore your <em>movement</em>, reclaim your life</h1>
+    <p class="hero-sub">Evidence-based physiotherapy tailored to your body. We help you recover faster, move better, and stay pain-free — for good.</p>
+    <div class="hero-actions">
+      <button class="btn-primary" data-open-booking>Book a Session</button>
+      <a href="#services" class="btn-ghost">
+        Explore Services
+        <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path d="M5 12h14M12 5l7 7-7 7"/>
+        </svg>
+      </a>
+    </div>
+    <div class="hero-stats">
+      <div class="stat-item">
+        <span class="stat-num">15<span>K+</span></span>
+        <span class="stat-label">Patients Treated</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-num">98<span>%</span></span>
+        <span class="stat-label">Satisfaction Rate</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-num">16<span>yr</span></span>
+        <span class="stat-label">Of Experience</span>
+      </div>
+    </div>
+  </div>
+  <div class="hero-right">
+    <div class="hero-blob"></div>
+    <div class="hero-img-wrap">
+      <div class="hero-figure">
+        <div class="hero-badge hero-badge-1">
+          <div class="badge-icon">🦴</div>
+          <div class="badge-text">
+            <strong>Orthopedic Care</strong>
+            <span>Joints & Spine</span>
+          </div>
+        </div>
+        <div class="hero-badge hero-badge-2">
+          <div class="badge-icon">❤️</div>
+          <div class="badge-text">
+            <strong>4.9 / 5 Stars</strong>
+            <span>Over 2,400 reviews</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MARQUEE -->
+<div class="marquee-wrap">
+  <div class="marquee-track" id="marquee">
+    <span>Sports Rehab</span><span class="dot">✦</span>
+    <span>Manual Therapy</span><span class="dot">✦</span>
+    <span>Dry Needling</span><span class="dot">✦</span>
+    <span>Posture Correction</span><span class="dot">✦</span>
+    <span>Post-Surgery Recovery</span><span class="dot">✦</span>
+    <span>Chronic Pain Management</span><span class="dot">✦</span>
+    <span>Sports Rehab</span><span class="dot">✦</span>
+    <span>Manual Therapy</span><span class="dot">✦</span>
+    <span>Dry Needling</span><span class="dot">✦</span>
+    <span>Posture Correction</span><span class="dot">✦</span>
+    <span>Post-Surgery Recovery</span><span class="dot">✦</span>
+    <span>Chronic Pain Management</span><span class="dot">✦</span>
+  </div>
+</div>
+
+<!-- SERVICES -->
+<section class="services reveal" id="services">
+  <div class="services-head">
+    <div>
+      <div class="section-eyebrow">What We Do</div>
+      <h2 class="section-title">Treatments built<br>for <em>real results</em></h2>
+    </div>
+    <p>Every session is designed around your unique recovery goals — not a one-size-fits-all protocol.</p>
+  </div>
+  <div class="services-grid">
+    <div class="service-card reveal">
+      <div class="service-icon">🏃</div>
+      <div class="service-title">Sports Rehabilitation</div>
+      <p class="service-desc">Get back to peak performance after injury with tailored sport-specific recovery programs.</p>
+      <button class="service-link" data-open-booking style="background:none;border:none;cursor:pointer;padding:0;">Learn more →</button>
+    </div>
+    <div class="service-card featured reveal">
+      <div class="service-icon">🤲</div>
+      <div class="service-title">Manual Therapy</div>
+      <p class="service-desc">Hands-on joint mobilisation and soft-tissue work to reduce pain and restore range of motion fast.</p>
+      <button class="service-link" data-open-booking style="background:none;border:none;cursor:pointer;padding:0;">Learn more →</button>
+    </div>
+    <div class="service-card reveal">
+      <div class="service-icon">💉</div>
+      <div class="service-title">Dry Needling</div>
+      <p class="service-desc">Target stubborn trigger points and muscle tension with precision dry needling techniques.</p>
+      <button class="service-link" data-open-booking style="background:none;border:none;cursor:pointer;padding:0;">Learn more →</button>
+    </div>
+    <div class="service-card reveal">
+      <div class="service-icon">🧘</div>
+      <div class="service-title">Postural Analysis</div>
+      <p class="service-desc">Comprehensive assessment of alignment and movement patterns to correct dysfunction at the root.</p>
+      <button class="service-link" data-open-booking style="background:none;border:none;cursor:pointer;padding:0;">Learn more →</button>
+    </div>
+    <div class="service-card reveal">
+      <div class="service-icon">⚡</div>
+      <div class="service-title">Electrotherapy</div>
+      <p class="service-desc">TENS, ultrasound and laser therapies to accelerate tissue healing and reduce inflammation.</p>
+      <button class="service-link" data-open-booking style="background:none;border:none;cursor:pointer;padding:0;">Learn more →</button>
+    </div>
+    <div class="service-card reveal">
+      <div class="service-icon">🏥</div>
+      <div class="service-title">Post-Surgery Recovery</div>
+      <p class="service-desc">Structured rehabilitation protocols designed alongside your surgeon for optimal outcomes.</p>
+      <button class="service-link" data-open-booking style="background:none;border:none;cursor:pointer;padding:0;">Learn more →</button>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about reveal" id="about">
+  <div class="about-visual reveal">
+    <div class="about-img-placeholder"><img src="physio_about.png" alt="Physiotherapist guiding patient through rehabilitation exercises"/></div>
+    <div class="about-tag">🏆 Award-Winning Clinic</div>
+  </div>
+  <div class="about-content reveal">
+    <div class="section-eyebrow">How We Work</div>
+    <h2 class="section-title">A process that puts <em>you</em> first</h2>
+    <p>We don't believe in guesswork. Every treatment plan begins with thorough assessment and continues with ongoing monitoring — so you always know exactly where you stand.</p>
+    <div class="steps">
+      <div class="step">
+        <div class="step-num">01</div>
+        <div class="step-body">
+          <strong>Initial Assessment</strong>
+          <span>We map your pain, posture, movement, and history to build a complete clinical picture.</span>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-num">02</div>
+        <div class="step-body">
+          <strong>Personalised Plan</strong>
+          <span>A tailored treatment plan is created with clear milestones and realistic timelines.</span>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-num">03</div>
+        <div class="step-body">
+          <strong>Active Treatment</strong>
+          <span>Hands-on sessions, exercise prescription, and education every step of the way.</span>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-num">04</div>
+        <div class="step-body">
+          <strong>Long-Term Support</strong>
+          <span>Discharge planning and home programs to keep you moving well beyond the clinic.</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TEAM -->
+<section class="team" id="team">
+  <div class="team-head reveal">
+    <div class="section-eyebrow">Our Specialists</div>
+    <h2 class="section-title">Experienced hands, <em>genuine care</em></h2>
+  </div>
+  <div class="team-grid">
+    <div class="team-card reveal">
+      <div class="team-photo">
+        <img src="physio_dr_sarah.png" alt="Dr. Sarah Okafor - Lead Physiotherapist"/>
+      </div>
+      <div class="team-info">
+        <div class="team-name">Dr. Sarah Okafor</div>
+        <div class="team-role">Lead Physiotherapist</div>
+        <div class="team-exp">MSc Sports Physio · 12 yrs experience</div>
+      </div>
+    </div>
+    <div class="team-card reveal">
+      <div class="team-photo">
+        <img src="physio_dr_james.png" alt="Dr. James Reeves - Orthopedic Specialist"/>
+      </div>
+      <div class="team-info">
+        <div class="team-name">Dr. James Reeves</div>
+        <div class="team-role">Orthopedic Specialist</div>
+        <div class="team-exp">PhD Biomechanics · 9 yrs experience</div>
+      </div>
+    </div>
+    <div class="team-card reveal">
+      <div class="team-photo">
+        <img src="physio_dr_priya.png" alt="Dr. Priya Nair - Sports Rehab Physio"/>
+      </div>
+      <div class="team-info">
+        <div class="team-name">Dr. Priya Nair</div>
+        <div class="team-role">Sports Rehab Physio</div>
+        <div class="team-exp">BPhty (Hons) · 7 yrs experience</div>
+      </div>
+    </div>
+    <div class="team-card reveal">
+      <div class="team-photo">
+        <img src="physio_dr_marcus.png" alt="Dr. Marcus Chen - Chronic Pain Specialist"/>
+      </div>
+      <div class="team-info">
+        <div class="team-name">Dr. Marcus Chen</div>
+        <div class="team-role">Chronic Pain Specialist</div>
+        <div class="team-exp">DPT · 11 yrs experience</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials" id="testimonials">
+  <div class="section-eyebrow">Patient Stories</div>
+  <h2 class="section-title">Real recoveries, <em>real lives</em></h2>
+  <div class="testi-grid">
+    <div class="testi-card reveal">
+      <div class="testi-stars">★★★★★</div>
+      <p class="testi-text">"After my ACL surgery I was told I'd never run again. PhysioCore had me back on the pitch in 7 months. The team's knowledge and patience is extraordinary."</p>
+      <div class="testi-author">
+        <div class="testi-avatar">TM</div>
+        <div class="testi-author-info">
+          <strong>Tom M.</strong>
+          <span>Post-ACL Reconstruction</span>
+        </div>
+      </div>
+    </div>
+    <div class="testi-card reveal">
+      <div class="testi-stars">★★★★★</div>
+      <p class="testi-text">"I had chronic lower back pain for 3 years. Within 8 sessions with Dr. Okafor I was pain-free. The assessment was the most thorough I've ever experienced."</p>
+      <div class="testi-author">
+        <div class="testi-avatar">RL</div>
+        <div class="testi-author-info">
+          <strong>Rachel L.</strong>
+          <span>Chronic Back Pain</span>
+        </div>
+      </div>
+    </div>
+    <div class="testi-card reveal">
+      <div class="testi-stars">★★★★★</div>
+      <p class="testi-text">"The dry needling sessions made a remarkable difference to my shoulder. I've been to several clinics over the years — this is in a different league entirely."</p>
+      <div class="testi-author">
+        <div class="testi-avatar">AK</div>
+        <div class="testi-author-info">
+          <strong>Amir K.</strong>
+          <span>Rotator Cuff Injury</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA BANNER -->
+<div class="cta-banner" id="contact">
+  <div class="cta-inner reveal">
+    <div class="cta-text">
+      <div class="section-eyebrow">Get Started</div>
+      <h2 class="section-title">Ready to move<br><em>without pain?</em></h2>
+      <p>Book your initial assessment today. Most patients see measurable improvement within the first three sessions.</p>
+    </div>
+    <div class="cta-actions">
+      <a href="tel:+254115000828" class="btn-white">📞 Call Us Now</a>
+      <button class="btn-outline-white" data-open-booking>Book Online</button>
+    </div>
+  </div>
+</div>
+
+<!-- BOOKING MODAL -->
+<div class="modal" id="bookingModal">
+  <div class="modal-content">
+    <div class="modal-header">
+      <h2>Book Your Session</h2>
+      <button class="close-modal">&times;</button>
+    </div>
+    
+    <form id="bookingForm">
+      <div class="form-row">
+        <div class="form-group">
+          <label for="fullName">Full Name *</label>
+          <input type="text" id="fullName" name="fullName" required>
+        </div>
+        <div class="form-group">
+          <label for="email">Email *</label>
+          <input type="email" id="email" name="email" required>
+        </div>
+      </div>
+
+      <div class="form-row">
+        <div class="form-group">
+          <label for="phone">Phone Number *</label>
+          <input type="tel" id="phone" name="phone" required>
+        </div>
+        <div class="form-group">
+          <label for="preferredDate">Preferred Date *</label>
+          <input type="date" id="preferredDate" name="preferredDate" required>
+        </div>
+      </div>
+
+      <div class="form-row">
+        <div class="form-group">
+          <label for="preferredTime">Preferred Time *</label>
+          <input type="time" id="preferredTime" name="preferredTime" required>
+        </div>
+        <div class="form-group">
+          <label for="service">Service Type *</label>
+          <select id="service" name="service" required>
+            <option value="">Select a service</option>
+            <option value="sports-rehab">Sports Rehabilitation</option>
+            <option value="manual-therapy">Manual Therapy</option>
+            <option value="dry-needling">Dry Needling</option>
+            <option value="postural-analysis">Postural Analysis</option>
+            <option value="electrotherapy">Electrotherapy</option>
+            <option value="post-surgery">Post-Surgery Recovery</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label for="message">Additional Notes</label>
+        <textarea id="message" name="message" placeholder="Tell us about your condition or any questions..."></textarea>
+      </div>
+
+      <div class="form-group">
+        <button type="submit" class="btn-submit">Confirm Booking</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <a href="#" class="nav-logo">Physio<span>Core</span></a>
+      <p>Evidence-based physiotherapy helping you recover, move better, and live fully.</p>
+      <div class="footer-socials">
+        <button class="social-btn">📸</button>
+        <button class="social-btn">📘</button>
+        <button class="social-btn">💼</button>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Services</h4>
+      <ul>
+        <li><a href="#">Sports Rehab</a></li>
+        <li><a href="#">Manual Therapy</a></li>
+        <li><a href="#">Dry Needling</a></li>
+        <li><a href="#">Electrotherapy</a></li>
+        <li><a href="#">Post-Surgery</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Clinic</h4>
+      <ul>
+        <li><a href="#">About Us</a></li>
+        <li><a href="#">Our Team</a></li>
+        <li><a href="#">Patient Stories</a></li>
+        <li><a href="#">Blog</a></li>
+        <li><a href="#">Careers</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Contact</h4>
+      <ul>
+        <li><a href="#">📍 Kenya Re Towers, Nairobi</a></li>
+        <li><a href="tel:+254115000828">📞 +254 115 000 828</a></li>
+        <li><a href="mailto:hello@physiocore.com">✉️ hello@physiocore.com</a></li>
+        <li><a href="#">Mon–Fri 7am – 7pm</a></li>
+        <li><a href="#">Sat 8am – 2pm</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 PhysioCore. All rights reserved.</span>
+    <span>Privacy Policy · Terms of Service</span>
+  </div>
+</footer>
+
+<!-- NOTIFICATION TOAST CONTAINER -->
+<div id="toastContainer" class="toast-container"></div>
+
+<!-- FLOATING MAIL/NOTIFICATION CENTER BUTTON -->
+<button id="notiCenterToggle" class="noti-center-toggle" aria-label="Notifications and Mail Center">
+  <span class="noti-icon">✉️</span>
+  <span id="notiBadge" class="noti-badge">0</span>
+</button>
+
+<!-- NOTIFICATION & MAIL CENTER -->
+<div id="notificationCenter" class="noti-center">
+  <div class="noti-center-header">
+    <h3>Communication Center</h3>
+    <button id="closeNotiCenter" class="close-noti-btn">&times;</button>
+  </div>
+  
+  <div class="noti-center-tabs">
+    <button class="tab-btn active" data-tab="emails">Emails (<span id="emailCount">0</span>)</button>
+    <button class="tab-btn" data-tab="reminders">Reminders (<span id="reminderCount">0</span>)</button>
+  </div>
+  
+  <div class="noti-center-content">
+    <div id="tabEmails" class="tab-content active">
+      <div id="emailList" class="email-list">
+        <div class="empty-state">No emails received yet. Book a session to get a confirmation email.</div>
+      </div>
+    </div>
+    
+    <div id="tabReminders" class="tab-content">
+      <div id="reminderList" class="reminder-list">
+        <div class="empty-state">No upcoming reminders. Reminders will appear here before your booking.</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
